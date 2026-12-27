@@ -1,5 +1,9 @@
 ## Hi there 👋
-
+cd ~/Documents
+git clone https://github.com/evanmamahit77-stack/evanmamahit77-stack.git
+cp "/Users/mymac/Documents/Career and Project/Remote-Job-Blitz/02_PORTOFOLIO/github-profile-README.md" evanmamahit77-stack/README.md
+cd evanmamahit77-stack
+git add README.md && git commit -m "profile: real field record, anti-slop" && git push
 <!--
 **evanmamahit77-stack/evanmamahit77-stack** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
