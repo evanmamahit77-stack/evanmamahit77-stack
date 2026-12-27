@@ -23,7 +23,7 @@ Most engineers learn data centers from diagrams. I learned them from fiber scope
 
 ## Open learning in public
 
-**[DC Academy](https://evanmamahit77-stack.github.io/dc-academy-public/)** — my self-authored 7-module data center engineering curriculum: fiber optics, interconnection, data hall operations, BGP, EVPN/VXLAN, GPU fabric (GB200 NVL72), and field validation. Built because the material I needed didn't exist in one place.
+**[DC Academy](https://evanmamahit77-stack.github.io/dc-academy-public/)** — my self-authored 7-module data center engineering curriculum: fiber optics, interconnection, data hall operations, BGP, EVPN/VXLAN, GPU fabric (GB200 NVL72), and field validation. Built because the material I needed didn't exist in one place. Source: [dc-academy-public](https://github.com/evanmamahit77-stack/dc-academy-public).
 
 ## Currently
 
