@@ -1,16 +1,19 @@
-# Hi, I'm Evan Mamahit — Data Center & Network Infrastructure Engineer
+# Hi, I'm Evan Mamahit — AI Data Center Reliability & Network Infrastructure Engineer
 
-I commission and operate the physical layer behind AI compute: NVIDIA GB200/GB300 NVL72 clusters, InfiniBand fabrics, and the power systems that keep >75 MW of critical IT load alive.
+Everything I learn about AI infrastructure becomes a page here.
 
-Most engineers learn data centers from diagrams. I learned them from fiber scopes, busway terminals, and 3 AM break-fix calls.
+I commission and operate the physical layer behind AI compute: NVIDIA GB200/GB300 NVL72 clusters, InfiniBand fabrics, and the power and liquid-cooling systems that keep 100+ kW racks alive at a 17 MW AI facility.
+
+Most engineers learn data centers from diagrams. I learned them from fiber scopes, CDU sight glasses, busway terminals, and 3 AM break-fix calls.
 
 ## What I actually do
 
-- **GPU cluster bring-up** — full lifecycle for GB200/GB300 NVL72: power sequencing, POST validation, firmware verification, optical fabric link testing before handover
+- **GPU cluster bring-up** — full lifecycle for GB200/GB300 NVL72 (40+ racks): power sequencing, POST validation, firmware verification, InfiniBand Quantum-2 fabric testing before handover
+- **Liquid cooling chain** — CDU, manifolds, quick disconnects: reading cooling telemetry like an engineer, not an alarm-follower
 - **Fabric validation** — InfiniBand Quantum-2, UFM, MPO/MTP trunk arrays; EXFO FIP-500 fiber inspection and link budget testing
-- **Remote infrastructure ops** — OOB management (Avocent ACS, IPMI/BMC), resolving hardware issues without entering the hall
-- **Monitoring** — Grafana, Zabbix, PRTG, BMS; I build telemetry that catches faults before SLA breach
-- **Documentation** — NetBox DCIM, rack elevations, port maps; I write handover docs other engineers can execute from
+- **Monitoring** — Grafana, Zabbix, PRTG, BMS; I build telemetry and alert logic that catch faults before SLA breach
+- **Root cause analysis** — live critical infrastructure, end to end: correlate telemetry, isolate the layer, drive vendor engineering until the fix lands
+- **AI engineering** — built and shipped an AI-powered customer service assistant (Dabiko) off the floor
 
 ## Field record
 
@@ -23,17 +26,24 @@ Most engineers learn data centers from diagrams. I learned them from fiber scope
 
 ## Open learning in public
 
-**[DC Academy](https://evanmamahit77-stack.github.io/dc-academy-public/)** — my self-authored 7-module data center engineering curriculum: fiber optics, interconnection, data hall operations, BGP, EVPN/VXLAN, GPU fabric (GB200 NVL72), and field validation. Built because the material I needed didn't exist in one place. Source: [dc-academy-public](https://github.com/evanmamahit77-stack/dc-academy-public).
+**[DC Academy](https://evanmamahit77-stack.github.io/dc-academy-public/)** — my self-authored 7-module data center engineering curriculum: fiber optics, interconnection, data hall operations, BGP, EVPN/VXLAN, GPU fabric (GB200 NVL72), and field validation. Field notes, written from real incidents:
+
+- **[Lab 01 — Link Flap](https://evanmamahit77-stack.github.io/dc-academy-public/labs/lab-01-link-flap.html)** — why multi-port flaps point at the shared medium, not the hardware
+- **[Lab 02 — CDU Fault Isolation](https://evanmamahit77-stack.github.io/dc-academy-public/labs/lab-02-cdu-fault.html)** — gradual flow drop on a GB200 rack; trends beat thresholds
+- **[Lab 03 — BGP Advertisement](https://evanmamahit77-stack.github.io/dc-academy-public/labs/lab-03-bgp-advertisement.html)** — every cable green, one rack gone from the fabric map
+- **[NVL72 Rack Explorer](https://evanmamahit77-stack.github.io/dc-academy-public/diagram/nvl72-explorer.html)** — interactive tool: click a tray, see what it does and how it fails
+
+**[evanrcd.web.id](https://evanrcd.web.id)** — my landing page: field notes, tools, and the two sides of the same brain (infrastructure keeps AI running; AI does useful work).
 
 ## Currently
 
-- 📍 Jakarta, Indonesia (UTC+7) — open to remote infrastructure / DC ops / network roles
-- 🔭 Building out the next DC Academy modules and a personal infra portfolio
+- 📍 Jakarta, Indonesia (UTC+7) — open to data center / network / field engineering roles, remote-friendly
+- 🔭 Writing the next DC Academy labs and building the portfolio out
 - 🎯 Long-term: M.S. Electrical & Computer Engineering (2027)
 
 ## Contact
 
-**evanmamahit77@gmail.com** · [LinkedIn](https://linkedin.com/in/evanmamahit) · [CV](https://evanrcd.web.id)
+**evanmamahit77@gmail.com** · [LinkedIn](https://linkedin.com/in/evanmamahit) · [GitHub: evanrcd-landing](https://github.com/evanmamahit77-stack/evanrcd-landing)
 
 ---
 
