@@ -1,8 +1,8 @@
-# Hi, I'm Evan Mamahit — AI Data Center Reliability & Network Infrastructure Engineer
+# Hi, I'm Evan Mamahit — AI Data Center Commissioning & Reliability Engineer
 
 Everything I learn about AI infrastructure becomes a page here.
 
-I commission and operate the physical layer behind AI compute: NVIDIA GB200/GB300 NVL72 clusters, InfiniBand fabrics, and the power and liquid-cooling systems that keep 100+ kW racks alive at a 17 MW AI facility.
+I commission the physical layer behind AI compute: NVIDIA GB200/GB300 NVL72 clusters, InfiniBand fabrics, and the power and liquid-cooling systems that keep 100+ kW racks alive at a 17 MW AI facility. I work to approved MOPs and hand over documentation that survives the handover.
 
 Most engineers learn data centers from diagrams. I learned them from fiber scopes, CDU sight glasses, busway terminals, and 3 AM break-fix calls.
 
@@ -37,9 +37,9 @@ Most engineers learn data centers from diagrams. I learned them from fiber scope
 
 ## Currently
 
-- 📍 Jakarta, Indonesia (UTC+7) — open to data center / network / field engineering roles, remote-friendly
+- 📍 Jakarta, Indonesia (UTC+7) — open to commissioning, field service, and remote infrastructure roles. Open to relocation with visa sponsorship.
 - 🔭 Writing the next DC Academy labs and building the portfolio out
-- 🎯 Long-term: M.S. Electrical & Computer Engineering (2027)
+- 🎯 Next: commissioning and field service engineering abroad (available April 2027)
 
 ## Contact
 
